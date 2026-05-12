@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ZbTPJui3sBx/X5gTgyfmgTH8xkzMG+KsSKsz3CQ8QS8=",
+  "Source": "E-commerce.Api",
+  "BasePath": "_content/E-commerce.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,41 @@
+version: '3.9'
+
+services:
+
+  api:
+    build: .
+    container_name: ecommerce_api
+
+    ports:
+      - "8080:8080"
+
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+
+      ConnectionStrings__Default: Host=db;Port=5432;Database=CommerceDb;Username=myuser;Password=123456
+
+      Jwt__Key: SUPER_LONG_SECRET_KEY_123456789!!!
+      Jwt__Issuer: E-commerce
+      Jwt__Audience: E-commerceUsers
+
+    depends_on:
+      - db
+
+  db:
+    image: postgres:16
+    container_name: ecommerce_db
+
+    environment:
+      POSTGRES_DB: CommerceDb
+      POSTGRES_USER: myuser
+      POSTGRES_PASSWORD: 123456
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
