@@ -1431,11 +1431,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Business\\E-commerce.Business.csproj",
+      "projectUniqueName": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Business\\E-commerce.Business.csproj",
       "projectName": "E-commerce.Business",
-      "projectPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Business\\E-commerce.Business.csproj",
+      "projectPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Business\\E-commerce.Business.csproj",
       "packagesPath": "C:\\Users\\saraf\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Business\\obj\\",
+      "outputPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Business\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1457,8 +1457,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj": {
-              "projectPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj"
+            "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj": {
+              "projectPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj"
             }
           }
         }
@@ -1498,6 +1498,9 @@
         "assetTargetFallback": true,
         "warn": true,
         "frameworkReferences": {
+          "Microsoft.AspNetCore.App": {
+            "privateAssets": "none"
+          },
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }

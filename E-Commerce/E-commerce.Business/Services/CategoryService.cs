@@ -24,7 +24,7 @@ public class CategoryService : ICategoryService
         return new CategoryDto { Name = category.Name };
     }
 
-    public async Task CreateAsync(CategoryDto dto)
+    public async Task CreateAsync(CreateCategoryDto dto)
     {
         var category = new Category { Name = dto.Name };
 

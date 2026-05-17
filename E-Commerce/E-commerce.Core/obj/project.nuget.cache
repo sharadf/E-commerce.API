@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "lvxcyZGXch8vDM9T7pjLwmSqlgjeCBeiFSBtdLmOW/wyBBlSnfwghkBzIT6+knP/JVUMmXPoXnZRvh6c8gY5aA==",
+  "dgSpecHash": "VRWNU+pEA6l+EGcy1tZc0QDMvFc2IZiSlV6MKnePCjM8nYVLzVIRYuccPfW46SKmf6IFlB+jXMoY0zHekFuTEQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj",
+  "projectFilePath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\saraf\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\8.0.10\\microsoft.aspnetcore.cryptography.internal.8.0.10.nupkg.sha512",
     "C:\\Users\\saraf\\.nuget\\packages\\microsoft.aspnetcore.cryptography.keyderivation\\8.0.10\\microsoft.aspnetcore.cryptography.keyderivation.8.0.10.nupkg.sha512",

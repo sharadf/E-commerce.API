@@ -1,11 +1,39 @@
 {
   "Version": 1,
-  "Hash": "ZbTPJui3sBx/X5gTgyfmgTH8xkzMG+KsSKsz3CQ8QS8=",
+  "Hash": "oI73CyrHY2aw4f4pmh4+6zyGHupONTQ3ZBfmCBaWuq4=",
   "Source": "E-commerce.Api",
   "BasePath": "_content/E-commerce.Api",
   "Mode": "Default",
   "ManifestType": "Build",
   "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": []
+  "DiscoveryPatterns": [
+    {
+      "Name": "E-commerce.Api\\wwwroot",
+      "Source": "E-commerce.Api",
+      "ContentRoot": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Api\\wwwroot\\",
+      "BasePath": "_content/E-commerce.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Api\\wwwroot\\images\\products\\6ae79b67-3de4-4ff6-8cae-d2cb87beb23f_P1000106.JPG",
+      "SourceId": "E-commerce.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Api\\wwwroot\\",
+      "BasePath": "_content/E-commerce.Api",
+      "RelativePath": "images/products/6ae79b67-3de4-4ff6-8cae-d2cb87beb23f_P1000106.JPG",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\products\\6ae79b67-3de4-4ff6-8cae-d2cb87beb23f_P1000106.JPG"
+    }
+  ]
 }

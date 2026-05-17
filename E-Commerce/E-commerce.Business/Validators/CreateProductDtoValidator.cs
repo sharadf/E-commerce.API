@@ -34,12 +34,12 @@ public class CreateProductDtoValidator : AbstractValidator<CreateProductDto>
             .LessThan(100000)
             .WithMessage("Quantity must not exceed 100,000");
 
-        RuleFor(x => x.ImageUrl)
-            .MaximumLength(500)
-            .WithMessage("Image URL must not exceed 500 characters")
-            .Matches(@"^(https?:\/\/.*\.(jpg|png|gif|jpeg|webp))?$")
-            .When(x => !string.IsNullOrEmpty(x.ImageUrl))
-            .WithMessage("Invalid image URL format (must be jpg, png, gif, jpeg, webp)");
+        // RuleFor(x => x.ImageUrl)
+        //     .MaximumLength(500)
+        //     .WithMessage("Image URL must not exceed 500 characters")
+        //     .Matches(@"^(https?:\/\/.*\.(jpg|png|gif|jpeg|webp))?$")
+        //     .When(x => !string.IsNullOrEmpty(x.ImageUrl))
+        //     .WithMessage("Invalid image URL format (must be jpg, png, gif, jpeg, webp)");
 
         RuleFor(x => x.CategoryIds)
             .NotEmpty()

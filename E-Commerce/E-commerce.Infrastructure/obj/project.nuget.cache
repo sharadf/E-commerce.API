@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "WVECYmkGdd6XbpEydgnI11wiPeLs4xRGc0qCwj5Zatr4xPESI+K1IPjZn2FkOUE/i9vzTs4bksVOAKZQLx2bhw==",
+  "dgSpecHash": "69oPbazaOT4tAWO1R+BV1YKy/TKFaCfRRDnUO6/XVtqZoNlH/M5lOXL+sLWI99I647Tah/9bHUbDURJcQMf/xQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Infrastructure\\E-commerce.Infrastructure.csproj",
+  "projectFilePath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Infrastructure\\E-commerce.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\saraf\\.nuget\\packages\\bouncycastle.cryptography\\2.6.2\\bouncycastle.cryptography.2.6.2.nupkg.sha512",
     "C:\\Users\\saraf\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",

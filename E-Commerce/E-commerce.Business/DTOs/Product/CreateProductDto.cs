@@ -1,4 +1,5 @@
 using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Http;
 
 public sealed class CreateProductDto
 {
@@ -14,7 +15,7 @@ public sealed class CreateProductDto
     [Required]
     public int Quantity { get; set; }
 
-    public string? ImageUrl { get; set; }
+    public required IFormFile ImageUrl { get; set; }
 
     [Required]
     public List<int> CategoryIds { get; set; }

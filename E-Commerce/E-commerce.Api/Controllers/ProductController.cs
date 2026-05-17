@@ -21,7 +21,7 @@ public class ProductController : ControllerBase
 
     [HttpPost]
     [Authorize(Roles = "Admin")]
-    public async Task<IActionResult> Create(CreateProductDto dto)
+    public async Task<IActionResult> Create([FromForm] CreateProductDto dto)
     {
         var userId = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
 
@@ -32,7 +32,7 @@ public class ProductController : ControllerBase
 
     [HttpPut("{id}")]
     [Authorize(Roles = "Admin")]
-    public async Task<IActionResult> Update(int id, CreateProductDto dto)
+    public async Task<IActionResult> Update(int id, [FromForm] CreateProductDto dto)
     {
         await _service.UpdateAsync(id, dto);
         return Ok();

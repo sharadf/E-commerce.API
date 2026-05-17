@@ -17,7 +17,7 @@ public class CategoryController : ControllerBase
 
     [HttpPost]
     [Authorize(Roles = "Admin")]
-    public async Task<IActionResult> Create(CategoryDto dto)
+    public async Task<IActionResult> Create(CreateCategoryDto dto)
     {
         await _categoryService.CreateAsync(dto);
         return Ok(new { message = "Category created" });

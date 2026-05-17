@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Api\\wwwroot\\images\\products\\6ae79b67-3de4-4ff6-8cae-d2cb87beb23f_P1000106.JPG",
+      "PackagePath": "staticwebassets\\images\\products\\6ae79b67-3de4-4ff6-8cae-d2cb87beb23f_P1000106.JPG"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.E-commerce.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.E-commerce.Api.props",
+      "PackagePath": "build\\E-commerce.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.E-commerce.Api.props",
+      "PackagePath": "buildMultiTargeting\\E-commerce.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.E-commerce.Api.props",
+      "PackagePath": "buildTransitive\\E-commerce.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

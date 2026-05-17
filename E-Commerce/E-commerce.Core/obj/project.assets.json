@@ -821,11 +821,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj",
+      "projectUniqueName": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj",
       "projectName": "E-commerce.Core",
-      "projectPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj",
+      "projectPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Core\\E-commerce.Core.csproj",
       "packagesPath": "C:\\Users\\saraf\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-Commerce\\E-commerce.Core\\obj\\",
+      "outputPath": "C:\\Users\\saraf\\OneDrive\\Documents\\E-commerce.API\\E-Commerce\\E-commerce.Core\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
